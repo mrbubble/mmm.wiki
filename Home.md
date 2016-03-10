@@ -4,6 +4,7 @@ TODO:
   - Change Look dispatch logic for objects: Overview (if in room) vs. Detail (if looked directly).
   - Add "Containers".
   - Rework inventory + hidden logic to use containers.
+  - Discuss concepts: auto-drop (limited rooms?), disambiguation (aliases)
   - Improve grammar
   - ~~Add per-room action dispatching~~
   - ~~Add "use" verb for objects~~
