@@ -5,6 +5,13 @@ TODO:
   - Document engine? :-P
   - Add tests?
   - Add idea of "open/close" to containers, so that objects can't be reached if closed.
+  - Rework containers into Entities, since every one has a container.
+  - Do structured dispatching of object descriptions.
+    - > look
+      There's a nightstand.
+      > look nightstand
+      There's a wallet on it.
+  
   - ~~Rework hidden logic to use containers.~~
   - ~~Add a way to set a function for "look $object" (other than just dispatch [$object] to the room). This will let us provide more details about the object, without requiring that they are taken (useful for objects that can't be taken)~~.
   - ~~Change Look dispatch logic for objects: Overview (if in room) vs. Detail (if looked directly)~~.
