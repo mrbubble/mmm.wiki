@@ -11,6 +11,7 @@ TODO:
     - There's a nightstand.
     - > look nightstand
     - There's a wallet on it.
+  - Add transitional messages to "Exits"
   
   - ~~Rework hidden logic to use containers.~~
   - ~~Add a way to set a function for "look $object" (other than just dispatch [$object] to the room). This will let us provide more details about the object, without requiring that they are taken (useful for objects that can't be taken)~~.
