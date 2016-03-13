@@ -1,8 +1,7 @@
 TODO:
   - Have aliases for game entities
     - If multiple objects have the same alias, dispatch first to the one in the current room or inventory.
-      - Fix bug with aliases: NAME shouldn't take precedence. Once this is done, remove TODO in the code for murd.BANK_PALM_TREE.
-      - 
+      - Fix bug with aliases. NAME shouldn't take precedence. Once this is done, remove TODO in the code for murd.BANK_PALM_TREE.
   - Make it possible to have aliases for rooms that are only applicable from other rooms.
     - This is important because aliases for rooms can be very much context dependant. For example, "apartment" refers to murd.BEDROOM from murd.BRUP.*PLATZ but not from murd.RESTROOM. Or, for example, currently if you're in murd.WIEDIKON and you "go station", that's interpreted as "go enge." Another example is "go out" if you're in murd.BANK_LIFT.
   - Add property for objects: SkipRoomDescription: function(world) { return true or false; }
