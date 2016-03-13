@@ -6,6 +6,7 @@ TODO:
     - This is important because aliases for rooms can be very much context dependant. For example, "apartment" refers to murd.BEDROOM from murd.BRUP.*PLATZ but not from murd.RESTROOM. Or, for example, currently if you're in murd.WIEDIKON and you "go station", that's interpreted as "go enge." Another example is "go out" if you're in murd.BANK_LIFT.
   - Add property for objects: SkipRoomDescription: function(world) { return true or false; }
     - Equivalent to explicitly removing objects from the description (through DescribeObjects in the room), but easier.
+  - Add shortcuts
   - Discuss concepts: auto-drop (limited rooms?), disambiguation (aliases)
   - Improve grammar
   - Document engine? :-P
