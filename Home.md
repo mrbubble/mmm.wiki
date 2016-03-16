@@ -1,4 +1,6 @@
 TODO:
+  - Discuss implications of Aliases + Exits changes.
+  - Add transitional messages to "Exits"
   - Have aliases for game entities
     - If multiple objects have the same alias, dispatch first to the one in the current room or inventory.
       - Fix bug with aliases. NAME shouldn't take precedence. Once this is done, remove TODO in the code for murd.BANK_PALM_TREE.
@@ -12,7 +14,6 @@ TODO:
   - Document engine? :-P
   - Add tests?
   - Add idea of "open/close" to containers, so that objects can't be reached if closed.
-  - Add transitional messages to "Exits"
   
   - ~~Do structured dispatching of object descriptions.~~
   - ~~Rework containers into Entities, since every one has a container.~~
